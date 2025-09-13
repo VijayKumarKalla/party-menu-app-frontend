@@ -1,0 +1,106 @@
+:root {
+    --bg: #f6f7fb;
+    --card: #fff;
+    --primary: #1f6feb;
+    --muted: #666;
+    --accent: #10b981;
+  }
+  body { margin:0; font-family: Inter, Arial, sans-serif; background:var(--bg); color:#111; }
+  .container { max-width:1000px; margin:20px auto; padding:16px; }
+  
+  .header { text-align:center; padding:18px 0; }
+  .header h1 { margin:0; font-size:22px; }
+  .header .sub { margin:6px 0 0; color:var(--muted); font-size:13px; }
+  
+  .tabs { display:flex; gap:8px; margin:12px 0 16px; }
+  .tab { background:transparent; border:1px solid #e2e6ef; padding:8px 12px; border-radius:10px; cursor:pointer; display:flex; gap:8px; align-items:center; }
+  .tab.active { background:var(--primary); color:white; border-color:var(--primary); }
+  .tab .count { background:rgba(0,0,0,0.06); padding:2px 8px; border-radius:8px; font-size:12px; }
+  
+  .controls-row { display:flex; gap:12px; align-items:center; margin-bottom:16px; }
+  .searchbar input { padding:10px 12px; border-radius:10px; border:1px solid #e2e6ef; min-width:260px; }
+  .filters { display:flex; gap:8px; }
+  .pill { display:inline-flex; align-items:center; gap:8px; padding:8px 10px; border-radius:999px; border:1px solid #e6eaf5; cursor:pointer; user-select:none; }
+  .pill.on { background:#eef9f2; border-color: #c8f1dc; }
+  
+  .dish-list { display:grid; grid-template-columns: repeat(auto-fill,minmax(280px,1fr)); gap:14px; }
+  .dish-card { background:var(--card); border-radius:12px; padding:12px; display:flex; gap:12px; align-items:flex-start; box-shadow:0 1px 4px rgba(16,24,40,0.04); border:1px solid #eef2ff; }
+  .dish-card.selected { outline: 2px solid #dbeafe; }
+  .dish-img { width:96px; height:86px; border-radius:8px; background:#afd3f7; display:flex; align-items:center; justify-content:center; color:#999; font-weight:600; }
+  .dish-body { flex:1; }
+  .dish-top { display:flex; justify-content:space-between; align-items:center; }
+  .dish-top h3 { margin:0; font-size:16px; }
+  .desc { margin:6px 0 12px; color:var(--muted); font-size:13px; }
+  .card-actions { display:flex; gap:10px; align-items:center; }
+  .btn { padding:8px 12px; border-radius:8px; border: none; cursor:pointer; width: 80px; }
+  .positionBtn {position: relative; top: -15px; left: 8px; }
+  .btn.add { background:#fff; color:rgb(48, 201, 28); }
+  .btn.remove { background:#fff; color:rgb(217, 46, 46); 
+    /* border:1px solid var(--primary); */
+ }
+  .link-btn { text-decoration:none; font-size:13px; color:var(--primary); }
+  /* -------------- Summary bar (fixed) -------------- */
+.summary-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 16px;              /* slight gap from bottom */
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  pointer-events: none;      /* outer wrapper should not capture clicks */
+}
+
+/* When container is inside summary-bar, remove its vertical margin 
+   so it doesn't add extra space. Keep horizontal padding and max-width. */
+.summary-bar .container {
+  margin: 0;                 /* override global margin: 20px auto */
+  padding-left: 16px;        /* same horizontal padding as your page container */
+  padding-right: 16px;
+  width: 100%;
+  max-width: 1000px;         /* same max-width as page container */
+  box-sizing: border-box;
+}
+
+/* the actual visible card inside the container */
+.summary-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: var(--card);
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.08);
+  pointer-events: auto;      /* allow clicks inside this card */
+}
+
+/* small responsive tweaks */
+@media (max-width: 520px) {
+  .summary-bar { bottom: 10px; }
+  .summary-inner { padding: 10px 12px; }
+  .summary-bar .container { padding-left: 12px; padding-right: 12px; }
+}
+
+/* example button style (keep your present styles if different) */
+.continue-btn {
+  background: var(--accent);
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.continue-btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+  .continue-btn { background:var(--accent); border:none; color:white; padding:10px 16px; border-radius:8px; cursor:pointer; }
+  
+  .ingredient-page .back { margin-bottom:12px; }
+  .ingredient-card { background:var(--card); padding:16px; border-radius:10px; }
+  .ingredient-list { list-style:none; padding:0; margin:8px 0 0; }
+  .ingredient-list li { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px dashed #f1f5f9; }
+  .no-results { color:var(--muted); padding:20px 0; }
+  

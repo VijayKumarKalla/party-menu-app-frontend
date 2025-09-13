@@ -1,0 +1,22 @@
+{
+    "1": [
+      { "name": "Paneer", "qty": "250 g" },
+      { "name": "Onion", "qty": "1 large" },
+      { "name": "Capsicum", "qty": "1/2 cup" },
+      { "name": "Tomato", "qty": "2" }
+    ],
+    "101": [
+      { "name": "Chicken", "qty": "300 g" },
+      { "name": "Yogurt", "qty": "1/4 cup" },
+      { "name": "Tikka masala", "qty": "1 tbsp" }
+    ],
+    "201": [
+      { "name": "Milk Powder", "qty": "1 cup" },
+      { "name": "Sugar", "qty": "1/2 cup" }
+    ],
+    "301": [
+      { "name": "Potatoes", "qty": "500 g" },
+      { "name": "Salt", "qty": "to taste" }
+    ]
+  }
+  

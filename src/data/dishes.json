@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "name": "Kadhai Paneer 1",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" }
+  },
+  {
+    "id": 2,
+    "name": "Kadhai Paneer 2",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" }
+  },
+  {
+    "id": 3,
+    "name": "Butter Chicken",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "description": "Chicken cooked in a creamy tomato-based gravy.",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian" }
+  },
+  {
+    "id": 4,
+    "name": "Dal Makhani",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Slow-cooked black lentils in a rich and creamy gravy.",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian" }
+  },
+  {
+    "id": 101,
+    "name": "Chicken Tikka",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "description": "Succulent chicken tikka pieces.",
+    "image": null,
+    "category": { "id": 2, "name": "BBQ" }
+  },
+  {
+    "id": 102,
+    "name": "Paneer Tikka",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Cubes of paneer marinated and grilled to perfection.",
+    "image": null,
+    "category": { "id": 2, "name": "BBQ" }
+  },
+  {
+    "id": 103,
+    "name": "Hummus & Pita",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Smooth hummus served with warm pita bread.",
+    "image": null,
+    "category": { "id": 2, "name": "BBQ" }
+  },
+  {
+    "id": 201,
+    "name": "Gulab Jamun",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Sweet syrupy dumplings.",
+    "image": null,
+    "category": { "id": 3, "name": "Sweets" }
+  },
+  {
+    "id": 202,
+    "name": "Rasgulla",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Soft and spongy cheese balls soaked in syrup.",
+    "image": null,
+    "category": { "id": 3, "name": "Sweets" }
+  },
+  {
+    "id": 203,
+    "name": "Gajar Ka Halwa",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Carrot dessert made with milk and ghee.",
+    "image": null,
+    "category": { "id": 3, "name": "Sweets" }
+  },
+  {
+    "id": 301,
+    "name": "French Fries",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Crispy salted fries.",
+    "image": null,
+    "category": { "id": 4, "name": "Snacks" }
+  },
+  {
+    "id": 302,
+    "name": "Onion Rings",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Golden, crispy battered onion rings.",
+    "image": null,
+    "category": { "id": 4, "name": "Snacks" }
+  },
+  {
+    "id": 303,
+    "name": "Masala Papad",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Crispy papad topped with onions, tomatoes, and spices.",
+    "image": null,
+    "category": { "id": 4, "name": "Snacks" }
+  },
+  {
+    "id": 304,
+    "name": "Spring Rolls",
+    "mealType": "SIDES",
+    "type": "VEG",
+    "description": "Crispy rolls filled with vegetables and served with sauce.",
+    "image": null,
+    "category": { "id": 4, "name": "Snacks" }
+  },
+  {
+    "id": 401,
+    "name": "Pineapple Fried Rice",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Stir-fried rice with pineapple chunks and mixed vegetables.",
+    "image": null,
+    "category": { "id": 5, "name": "Chinese" }
+  },
+  {
+    "id": 402,
+    "name": "Chili Chicken",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "description": "Spicy and tangy chicken tossed with bell peppers and onions.",
+    "image": null,
+    "category": { "id": 5, "name": "Chinese" }
+  },
+  {
+    "id": 403,
+    "name": "Vegetable Manchurian",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy vegetable balls tossed in a tangy sauce.",
+    "image": null,
+    "category": { "id": 5, "name": "Chinese" }
+  },
+  {
+    "id": 404,
+    "name": "Hot & Sour Soup",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Spicy and sour soup with vegetables.",
+    "image": null,
+    "category": { "id": 5, "name": "Chinese" }
+  }
+]

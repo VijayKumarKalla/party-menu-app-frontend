@@ -1,0 +1,111 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 2000; /* make sure it’s above SummaryBar */
+  }
+  
+  .modal-sheet {
+    width: 100%;
+    max-height: 50%;
+    background: #fff;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 16px 0;           /* remove horizontal padding here */
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.2);
+    animation: slideUp 0.3s ease-out;
+    overflow-y: auto;
+  }
+  
+  /* container inside modal-sheet should look same as page container */
+  .modal-sheet .container {
+    margin: 0 auto;            /* center horizontally */
+    padding: 0 16px;           /* match page padding */
+    max-width: 1000px;         /* same as .container */
+  }
+  
+  .modal-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+  }
+  
+  
+  .modal-header .close {
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .modal-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  
+  .modal-info {
+    flex: 1;
+  }
+  
+  .modal-info h2 {
+    margin: 0 0 4px;
+    font-size: 20px;
+  }
+  
+  .modal-info .type {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  .modal-info .desc {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  
+  .modal-info .btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+  }
+  .btn.add {
+    background: #1f6feb;
+    color: #fff;
+  }
+  .btn.remove {
+    background: #fff;
+    color: #1f6feb;
+    border: 1px solid #1f6feb;
+  }
+  
+  .modal-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 12px;
+    background: #57a6f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .modal-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  
